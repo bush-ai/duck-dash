@@ -1,0 +1,17 @@
+{
+  "defaultFluctuation": {"multiplierMin":0.82,"multiplierMax":1.18,"intervalMinSeconds":5.0,"intervalMaxSeconds":10.0,"transitionSeconds":1.5},
+  "opponents": [
+    {"id":"jace","name":"Jace","difficulty":"casual","enabled":true,"wpmMin":31,"wpmMax":39},
+    {"id":"swaggy","name":"Swaggy","difficulty":"casual","enabled":true,"wpmMin":30,"wpmMax":38},
+    {"id":"mook","name":"Mook","difficulty":"casual","enabled":true,"wpmMin":29,"wpmMax":37},
+    {"id":"numbers","name":"Numbers","difficulty":"casual","enabled":true,"wpmMin":32,"wpmMax":41},
+    {"id":"wrecks","name":"Wrecks","difficulty":"challengers","enabled":true,"wpmMin":53,"wpmMax":63},
+    {"id":"johnny","name":"Johnny","difficulty":"challengers","enabled":true,"wpmMin":53,"wpmMax":64},
+    {"id":"capsidal","name":"Capsidal","difficulty":"challengers","enabled":true,"wpmMin":55,"wpmMax":66},
+    {"id":"cwadz","name":"cWadz","difficulty":"challengers","enabled":true,"wpmMin":57,"wpmMax":68},
+    {"id":"simp","name":"Simp","difficulty":"cdl","enabled":true,"wpmMin":60,"wpmMax":71},
+    {"id":"mercules","name":"Mercules","difficulty":"cdl","enabled":true,"wpmMin":61,"wpmMax":75},
+    {"id":"hydra","name":"Hydra","difficulty":"cdl","enabled":true,"wpmMin":62,"wpmMax":78},
+    {"id":"dashy","name":"Dashy","difficulty":"cdl","enabled":true,"wpmMin":64,"wpmMax":81}
+  ]
+}

@@ -1,0 +1,12 @@
+/node_modules/
+/.npm-cache/
+/dist/
+/playwright-report/
+/test-results/
+/.tools/
+/art/
+!/art/build-models.mjs
+!/art/ASSET-SOURCES.md
+/initial-setup/
+*.blend
+*.blend1

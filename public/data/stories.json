@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dd-back-door",
+    "title": "The Back Door",
+    "enabled": true,
+    "text": "Mook bought a fingerprint lock to keep Lu out of the Bush back door. He pressed his thumb against it. Access denied. Lu opened the door from inside, handed him a visitor badge, and said, \"I can get you ten minutes with Mook if you wait here.\""
+  },
+  {
+    "id": "dd-jace-last-call",
+    "title": "The Dating Combine",
+    "enabled": true,
+    "text": "On Jace's dating stream, Numbers asked a girl where she saw herself in five years. She said, \"Hopefully out of this Discord call.\" Jerry gave her full marks for a clear exit strategy. Jace tried to ask a follow-up, but she'd already left."
+  },
+  {
+    "id": "dd-mook-noise",
+    "title": "Noise Complaint",
+    "enabled": true,
+    "text": "The neighbor knocked to tell Mook he could hear every word of the Bush Cup through the wall. Mook turned the stream down. The neighbor knocked again ten seconds later. \"I didn't say turn it off. I said tell me why we keep giving up top control.\""
+  },
+  {
+    "id": "dd-jerry-scrim",
+    "title": "Just a Scrim",
+    "enabled": true,
+    "text": "Bush won one map in scrims and Jerry took the squad out for a championship dinner. The waiter asked if they were celebrating a special occasion. Jerry said, \"Yeah, we're up one.\" His phone buzzed before the bread arrived. \"Just the check, actually.\""
+  },
+  {
+    "id": "dd-gm-chair",
+    "title": "The GM Chair",
+    "enabled": true,
+    "text": "Jace made a fan the Bush GM for one day. The guy traded the practice whiteboard for a second microwave, then announced the team would finally have back-to-back hot meals. Jerry wanted to fire him until he found out he was getting the first burrito."
+  },
+  {
+    "id": "dd-atlanta-watch",
+    "title": "The Receipt",
+    "enabled": true,
+    "text": "Abe was frying, so Jerry texted him, \"Where was this when you played for Bush?\" Abe sent back a picture from when Bush won Atlanta. No caption. Jerry spent ten seconds typing a reply, deleted it, and sent, \"You got that in higher resolution?\""
+  }
+]
